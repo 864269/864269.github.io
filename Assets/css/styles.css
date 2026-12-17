@@ -1,0 +1,27 @@
+/* Means css applies to everything on my site */
+* {
+ background-color: #ffffff;
+ color: #46619b;
+  font-family: "Trebuchet MS", "Lucida Sans Unicode", sans-serif;
+ line-height: 1.6;
+ text-align: center;
+}
+
+.contact-details {
+ max-width: 500px;
+ margin: 24px auto;
+}
+
+.contact-details dt {
+ font-weight: bold;
+ margin-top: 12px;
+}
+
+.contact-details dd {
+ margin: 0;
+}
+
+table {
+  margin-left: auto;
+  margin-right: auto;
+}

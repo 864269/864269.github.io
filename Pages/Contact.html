@@ -1,0 +1,139 @@
+<!DOCTYPE html>
+<!--Basic HTML-->
+ <!--Semantic and Media-->
+ <!--Form-->
+<html lang="en">
+    <head>
+        <title>Contact Us</title>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+      <link rel="stylesheet" href="../assets/css/styles.css">
+      <link rel="javascript" href="../assets/javascript/javascript.js">
+    </head>
+        <body>
+        <header>
+            <a href="../index.html">
+           <svg width="44" height="44" viewBox="0 0 44 44" role="img" aria-label="Soccer Ball">
+               <circle cx="22" cy="22" r="20" fill="#ffffff" stroke="#46619b" stroke-width="2"/>
+               <polygon points="22,12 31,19 27,30 17,30 13,19" fill="#46619b"/>
+               <path d="M22 12V2 M31 19l9 3 M27 30l6 8 M17 30l-6 8 M13 19l-9 3" fill="none" stroke="#46619b" stroke-width="1.5"/>
+           </svg>
+           </a>
+           <nav>
+           <a href="../index.html">Home</a>
+           <a href="about.html">About</a>
+           <a href="contact.html">Contact</a>
+        </nav>
+        </header>
+
+        <main>
+                <!--Semantic and Media-->
+            <section>
+              <h1>&lt;Contact Us&#62;</h1>
+                <p>If you have any <em>questions</em> or <strong>concerns</strong>, please feel free to reach out to us using the contact information below.</p>
+                <p>Our website follows <abbr title="United States Soccer">U.S.Soccer</abbr> guidelines.</p>
+                <iframe src="https://www.ussoccer.com/" width="600" height="450" style="border:0;"></iframe>
+                <p>Our customer hours are <time datetime="09:00">9:00 AM</time> to <time datetime="17:00">5:00 PM</time>.</p>
+                <!--Form-->
+      <form id="contact-form">
+        <fieldset>
+          <legend>Survey</legend>
+          <label for="full-name">Name:</label>
+          <input type="text" id="full-name" name="name" placeholder="e.g., Alex Morgan" autocomplete="name" inputmode="text" minlength="2" maxlength="50" pattern="[A-Za-zÀ-ÖØ-öø-ÿ' \-]+" title="Use 2 to 50 letters." required size="40">
+<br>
+          <label for="email">Email address (required):</label>
+          <input
+            placeholder="example@email.com"
+            required
+            id="email"
+            type="email"
+            name="email"
+            autocomplete="email"
+            inputmode="email"
+            minlength="6"
+            maxlength="254"
+            size="20"
+          />
+          <br>
+          <label for="age">Age (optional):</label>
+          <input type="number" name="age" id="age" min="3" max="100" inputmode="numeric" placeholder="e.g., 18" />
+        </fieldset>
+
+        <fieldset>
+          <legend>Did you learn from our website?</legend>
+          <input id="yes-option" type="radio" name="hotel-stay" value="yes" required />
+          <label for="yes-option">Yes</label>
+          <input id="no-option" type="radio" name="hotel-stay" value="no" />
+          <label for="no-option">No</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>
+            What spoke out to you the most? (Check all that apply)
+          </legend>
+
+          <input type="checkbox" id="LS" name="choice" value="LS" />
+          <label for="LS">Learning Soccer</label>
+
+          <input
+            type="checkbox"
+            id="PS"
+            name="choice"
+            value="PS"
+          />
+          <label for="PS">Playing Soccer</label>
+
+            <input type="checkbox" id="coaches" name="choice" value="coaches" />
+            <label for="coaches">Coaching</label>
+        </fieldset>
+
+        <fieldset>
+          <legend>Ratings</legend>
+
+          <label for="service">Did you like the website?</label>
+
+          <select name="service" id="service" required>
+            <option value="" disabled selected>Select a rating</option>
+            <option value="poor">Poor</option>
+            <option value="satisfactory">Satisfactory</option>      
+            <option value="good">Good</option>  
+            <option value="very-good">Very Good</option>
+            <option value="excellent">Excellent</option>
+          </select>
+
+        </fieldset>
+
+        <label for="comments">Other Comments?</label>
+        <textarea cols="30" rows="10" name="comments" id="comments" minlength="10" maxlength="500" inputmode="text" placeholder="Share a little more (10-500 characters)..." title="If you leave a comment, enter between 10 and 500 characters."></textarea>
+
+        <button type="submit">Let's Talk</button>
+      </form>
+
+                <!--Semantic-->
+                <dl class="contact-details">
+                    <dt>Email</dt>  
+                    <dd><a href="mailto:info@soccerclub.com">info@soccerclub.com</a></dd>
+
+                    <dt>Phone</dt>
+                    <dd>(123) 456-7890</dd>
+
+                    <dt>Address</dt>
+                    <dd>123 Soccer Street, City, State 12345</dd>
+                </dl>
+
+                <blockquote>
+                    <q>Success is no accident, It's destiny.</q>
+                    <cite>Someone I wish I knew</cite>
+                </blockquote>
+
+
+            </section>
+        </main>
+
+        <footer>
+            <p>Soccer Website - Built by Sebastian Morariu.</p>
+        </footer>
+
+
+    </body>
+</html>
